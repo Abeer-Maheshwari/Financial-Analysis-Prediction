@@ -2,6 +2,12 @@
 
 **Author:** Abeer Maheshwari
 
+[![Python](https://img.shields.io/badge/Python-3.10+-3776AB)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B)](https://streamlit.io/)
+[![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E)](https://scikit-learn.org/)
+[![Plotly](https://img.shields.io/badge/Plotly-3F4F75)](https://plotly.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 This program is a "Quantamental" analysis dashboard that fuses real-time market data, alternative sentiment analysis, and prediction market odds into deep strategic insights using Llama 3.
 
 It is designed for high-frequency decision-making, as it moves beyond simple data display to provide actionable trade theses, volatility projections, and automated algorithmic strategy generation.
